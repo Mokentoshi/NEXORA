@@ -1,0 +1,35 @@
+{
+  "name": "nexora-analytics",
+  "private": true,
+  "scripts": {
+    "db:generate": "prisma generate",
+    "build": "next build --webpack",
+    "start": "next start -H 127.0.0.1 -p 3730",
+    "dev": "next dev --webpack -H 127.0.0.1 -p 3730"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "0.3.14",
+    "@fontsource-variable/inter": "^5.3.1",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@prisma/adapter-pg": "6.19.2",
+    "@prisma/client": "6.19.2",
+    "@tailwindcss/postcss": "^4.3.5",
+    "lucide-react": "^1.90.0",
+    "motion": "^15.0.2",
+    "next": "^16.5.1",
+    "pglite-prisma-adapter": "0.6.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.3",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.0",
+    "prettier": "^3.10.2",
+    "prisma": "6.19.2",
+    "typescript": "^5.9.3",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0"
+  }
+}

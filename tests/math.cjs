@@ -1,0 +1,25 @@
+const assert = require('node:assert/strict')
+const ts = require('typescript')
+const fs = require('node:fs')
+require.extensions['.ts']=(m,p)=>m._compile(ts.transpileModule(fs.readFileSync(p,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022}}).outputText,p)
+const {seed,signals,calculate,all,sources,periods,keys,csv}=require('../lib/analytics.ts')
+const {answer}=require('../lib/analyst.ts')
+const rows=seed()
+assert.equal(rows.length,720)
+assert.deepEqual(rows,seed())
+assert.equal(signals(rows).length,2)
+for(const period of periods)for(const channel of [all,...sources]){
+const a=calculate(rows,period,channel)
+assert.equal(a.data.length,period)
+assert.equal(a.now.revenue-a.now.expense,a.now.profit)
+assert.equal(a.now.conversion,100*a.now.orders/a.now.visits)
+assert.equal(a.future.length,7)
+assert.ok(a.forecast>0&&Number.isFinite(a.residual))
+assert.equal(csv(a,keys).split('\r\n').length,period+1)
+if(channel===all)assert.equal(a.distribution.reduce((x,v)=>x+v.revenue,0),a.now.revenue)
+}
+const a=calculate(rows,30,all)
+for(const [q,expect] of [['Сводка','Выручка'],['Прогноз на неделю','ожидаю'],['Какой канал лидирует?','Органика'],['Какая маржа?','Маржа'],['Где аномалии?','Реклама'],['Сколько мы потратили?','Расходы'],['Покажи конверсию','заказов'],['Какая выручка?','Выручка'],['Когда пойдёт снег?','Уточните']]){
+ const text=answer(q,a,rows);console.log(q,text.slice(0,55));assert.ok(text.includes(expect))
+}
+console.log('PASS 15 slices, 2 signals, 9 intents including unknown')

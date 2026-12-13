@@ -1,0 +1,35 @@
+generator client {
+  provider = "prisma-client-js"
+  engineType = "client"
+}
+datasource db {
+  provider = "postgresql"
+  url = env("DATABASE_URL")
+}
+model Member {
+  id String @id @default(uuid())
+  name String
+  email String @unique
+  role String
+  created DateTime @default(now())
+}
+model Report {
+  id String @id @default(uuid())
+  title String
+  period Int
+  channel String
+  metrics String[]
+  created DateTime @default(now())
+}
+model Seen {
+  event String @id
+}
+model Daily {
+  day String
+  channel String
+  revenue Int
+  expense Int
+  visits Int
+  orders Int
+  @@id([day, channel])
+}
