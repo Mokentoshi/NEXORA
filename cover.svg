@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img">
+<title>NEXORA — BUSINESS ANALYTICS</title>
+<rect width="1200" height="280" rx="18" fill="#21194a"/>
+<path d="M61 75h35" stroke="#b4a0ff" stroke-width="5"/>
+<text x="114" y="82" font-family="monospace" font-size="21" letter-spacing="3" font-weight="bold" fill="#b4a0ff">BUSINESS ANALYTICS</text>
+<text x="55" y="201" font-family="Arial,Helvetica,sans-serif" font-size="104" letter-spacing="-2" font-weight="bold" fill="#f8f5ff">NEXORA</text>
+<path d="M680 204 C786 189 813 41 910 123 S1077 52 1220 -18" fill="none" stroke="#b4a0ff" stroke-width="1.7" opacity="0.9"/>
+<path d="M680 207 C786 192 813 46 910 127 S1077 59 1220 -13" fill="none" stroke="#b4a0ff" stroke-width="1.7" opacity="0.874"/>
+<path d="M680 210 C786 195 813 51 910 131 S1077 66 1220 -8" fill="none" stroke="#b4a0ff" stroke-width="1.7" opacity="0.848"/>
+<path d="M680 213 C786 198 813 56 910 135 S1077 73 1220 -3" fill="none" stroke="#b4a0ff" stroke-width="1.7" opacity="0.8220000000000001"/>
+<path d="M680 216 C786 201 813 61 910 139 S1077 80 1220 2" fill="none" stroke="#b4a0ff" stroke-width="1.7" opacity="0.796"/>
+<path d="M680 219 C786 204 813 66 910 143 S1077 87 1220 7" fill="none" stroke="#b4a0ff" stroke-width="1.7" opacity="0.77"/>
+<path d="M680 222 C786 207 813 71 910 147 S1077 94 1220 12" fill="none" stroke="#b4a0ff" stroke-width="1.7" opacity="0.744"/>
+<path d="M680 225 C786 210 813 76 910 151 S1077 101 1220 17" fill="none" stroke="#b4a0ff" stroke-width="1.7" opacity="0.718"/>
+<path d="M680 228 C786 213 813 81 910 155 S1077 108 1220 22" fill="none" stroke="#b4a0ff" stroke-width="1.7" opacity="0.6920000000000001"/>
+<path d="M680 231 C786 216 813 86 910 159 S1077 115 1220 27" fill="none" stroke="#b4a0ff" stroke-width="1.7" opacity="0.666"/>
+<path d="M680 234 C786 219 813 91 910 163 S1077 122 1220 32" fill="none" stroke="#b4a0ff" stroke-width="1.7" opacity="0.64"/>
+<path d="M680 237 C786 222 813 96 910 167 S1077 129 1220 37" fill="none" stroke="#b4a0ff" stroke-width="1.7" opacity="0.6140000000000001"/>
+<path d="M680 240 C786 225 813 101 910 171 S1077 136 1220 42" fill="none" stroke="#b4a0ff" stroke-width="1.7" opacity="0.5880000000000001"/>
+<path d="M680 243 C786 228 813 106 910 175 S1077 143 1220 47" fill="none" stroke="#b4a0ff" stroke-width="1.7" opacity="0.562"/>
+<path d="M680 246 C786 231 813 111 910 179 S1077 150 1220 52" fill="none" stroke="#b4a0ff" stroke-width="1.7" opacity="0.536"/>
+<path d="M680 249 C786 234 813 116 910 183 S1077 157 1220 57" fill="none" stroke="#b4a0ff" stroke-width="1.7" opacity="0.51"/>
+<path d="M680 252 C786 237 813 121 910 187 S1077 164 1220 62" fill="none" stroke="#b4a0ff" stroke-width="1.7" opacity="0.48400000000000004"/>
+<path d="M680 255 C786 240 813 126 910 191 S1077 171 1220 67" fill="none" stroke="#b4a0ff" stroke-width="1.7" opacity="0.458"/>
+<path d="M680 258 C786 243 813 131 910 195 S1077 178 1220 72" fill="none" stroke="#b4a0ff" stroke-width="1.7" opacity="0.43200000000000005"/>
+<path d="M680 261 C786 246 813 136 910 199 S1077 185 1220 77" fill="none" stroke="#b4a0ff" stroke-width="1.7" opacity="0.406"/>
+<path d="M680 264 C786 249 813 141 910 203 S1077 192 1220 82" fill="none" stroke="#b4a0ff" stroke-width="1.7" opacity="0.38"/>
+<path d="M680 267 C786 252 813 146 910 207 S1077 199 1220 87" fill="none" stroke="#b4a0ff" stroke-width="1.7" opacity="0.3540000000000001"/>
+<path d="M680 270 C786 255 813 151 910 211 S1077 206 1220 92" fill="none" stroke="#b4a0ff" stroke-width="1.7" opacity="0.32800000000000007"/>
+<path d="M680 273 C786 258 813 156 910 215 S1077 213 1220 97" fill="none" stroke="#b4a0ff" stroke-width="1.7" opacity="0.30200000000000005"/>
+<path d="M680 276 C786 261 813 161 910 219 S1077 220 1220 102" fill="none" stroke="#b4a0ff" stroke-width="1.7" opacity="0.276"/>
+<path d="M680 279 C786 264 813 166 910 223 S1077 227 1220 107" fill="none" stroke="#b4a0ff" stroke-width="1.7" opacity="0.25"/>
+<path d="M680 199 C786 184 813 36 910 118 S1077 47 1220 -23" fill="none" stroke="#61e4df" stroke-width="4" opacity="1"/>
+<path d="M910 0v280" fill="none" stroke="#61e4df" stroke-width="1" opacity="0.4"/>
+<circle cx="910" cy="118" r="15" fill="#61e4df" opacity="0.25"/>
+<circle cx="910" cy="118" r="7" fill="#61e4df" opacity="1"/>
+</svg>
